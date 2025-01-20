@@ -7,6 +7,7 @@ The project consists of four components:
 * krana-server: The technical/database/backend/WebSocket server part of this project, integrating "krana-board" with dependencies such as ORM, API, Kafka, etc. It is written using Spring Boot.
 * krana-web-common: Contains common elements, data models, and utilities shared between krana-server and krana-client.
 * krana-client: A client application written as a Spring Boot MVC application.
+
 Since I am not familiar with Angular or React, I decided to write the first client as a Spring Boot MVC application.
 The krana-server is designed to be "client-independent." You can create your own client using REST (for login, sign-up, and non-game-related elements) and WebSocket.
 
