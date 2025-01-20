@@ -1,16 +1,14 @@
-# Project structure
-Project is written in Java, with elements of HTLM/CSS/JS (as client part and administration page in server). 
+# Project Structure
+The project is written in Java, with elements of HTML/CSS/JS (used for the client part and the administration page on the server).
 
-Project has four elements:
-* krana-board - logic of Lorcana game. This part contains "player part of table", so: cards in deck, cards in hand, elements counter, behaviour of cards. I want to write it in "pure" Java - without dependency of Spring Boot, databases, frontend, messages, etc.
-* krana-server - technical/database/backend/Websocket server part of this project, "krana-board" with dependencies, as ORM, API, Kafka etc. Written using Spring Boot.
-* krana-web-common - common elements, data, models in krana-server and krana-client.
-* krana-client - client as Spring Boot MVC application.
+The project consists of four components:
 
-Cause I'm not similar in Angular/React - I decided to write first client as Spring Boot MVC application.
+* krana-board: Implements the logic of the Lorcana game. This part contains the "player's part of the table," including the deck of cards, cards in hand, element counters, and card behaviors. I aim to write this in "pure" Java—without dependencies on Spring Boot, databases, front-end frameworks, messaging systems, etc.
+* krana-server: The technical/database/backend/WebSocket server part of this project, integrating "krana-board" with dependencies such as ORM, API, Kafka, etc. It is written using Spring Boot.
+* krana-web-common: Contains common elements, data models, and utilities shared between krana-server and krana-client.
+* krana-client: A client application written as a Spring Boot MVC application.
+Since I am not familiar with Angular or React, I decided to write the first client as a Spring Boot MVC application.
+The krana-server is designed to be "client-independent." You can create your own client using REST (for login, sign-up, and non-game-related elements) and WebSocket.
 
-krana-server should be "client-independent", you can write your own client, using REST (for log in, sign in, elements which are not part of game) and Websocket.
-
-# Network communication
-
-Comunnication between server and client by WebSocket (https://en.wikipedia.org/wiki/WebSocket). I will use serializable objects (as JSON), similar like REST, but in real time.
+# Network Communication
+Communication between the server and client occurs via WebSocket (https://en.wikipedia.org/wiki/WebSocket). I plan to use serializable objects (in JSON format), similar to REST but in real time.
