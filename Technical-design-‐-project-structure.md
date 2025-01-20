@@ -10,3 +10,7 @@ Project has four elements:
 Cause I'm not similar in Angular/React - I decided to write first client as Spring Boot MVC application.
 
 krana-server should be "client-independent", you can write your own client, using REST (for log in, sign in, elements which are not part of game) and Websocket.
+
+# Network communication
+
+Comunnication between server and client by WebSocket (https://en.wikipedia.org/wiki/WebSocket). I will use serializable objects (as JSON), similar like REST, but in real time.
